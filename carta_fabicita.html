@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta para Fabicita</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    background: black;
+    color: white;
+}
+
+.stars {
+    width: 100%;
+    height: 100%;
+    background: transparent url('https://www.transparenttextures.com/patterns/stardust.png');
+    position: absolute;
+    animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 5000px;}
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 20%;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 45px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: auto;
+    opacity: 0;
+    animation: fadeIn 4s forwards;
+    animation-delay: 2s;
+}
+
+.mensaje {
+    margin-top: 30px;
+    font-size: 28px;
+    color: #ff8cf0;
+    opacity: 0;
+    animation: fadeIn 4s forwards;
+    animation-delay: 4s;
+}
+
+button {
+    margin-top: 40px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4b91;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ff1f6d;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+    <h1>✨ Carta para Fabicita 💖</h1>
+
+    <p>
+        Proverbios 18:22 resalta el valor de encontrar una buena esposa, 
+        mientras que 1 Corintios 13:4-7 enseña que el amor es paciente y todo lo espera.
+    </p>
+
+    <div class="mensaje">
+        Te quiero mucho mi niña 💕
+    </div>
+
+    <button onclick="playMusic()">Tócame 💫</button>
+
+    <div id="player" style="display:none; margin-top:20px;">
+        <iframe width="300" height="170"
+        src="https://www.youtube.com/embed/6vKucgAeF_Q?autoplay=1"
+        frameborder="0" allow="autoplay"></iframe>
+    </div>
+</div>
+
+<script>
+function playMusic() {
+    document.getElementById("player").style.display = "block";
+}
+</script>
+
+</body>
+</html>
